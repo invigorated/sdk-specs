@@ -29,20 +29,20 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Vigo",
-            url: "https://repo.vigo.tech/repository/sdk-vigo/ios/v6.26.2.20261011/Vigo-v6.26.2.20261011.zip",
-            checksum: "32555995c8d0535ee8001868245220ed0de313218a78ceba2550cc0483c7de9e"
+            url: "https://repo.vigo.tech/repository/sdk-vigo/ios/v6.26.2.20261203/Vigo-v6.26.2.20261203.zip",
+            checksum: "f8c62c1dc4da49c3f9ce4347de2c653a43c7ff882087b968caba87e5346088a3"
         ),
 
         .binaryTarget(
             name: "vigoTransportTest",
-            url: "https://repo.vigo.tech/repository/sdk-vigo/ios/v6.26.2.20261011/VigoTransport-v6.26.2.20261011.zip",
-            checksum: "105fc07e57816a2899bb7ac2acdc3532f7aebaf4034151c0c2ca83ce128b6471"
+            url: "https://repo.vigo.tech/repository/sdk-vigo/ios/v6.26.2.20261203/VigoTransport-v6.26.2.20261203.zip",
+            checksum: "447c666c79eeec64bff3746ffe749a13ed40cee676da7ead2964558099a7b70d"
         ),
 
         .binaryTarget(
             name: "Vigotvios",
-            url: "https://repo.vigo.tech/repository/sdk-vigo/ios/v6.26.2.20261011/Vigotvios-v6.26.2.20261011.zip",
-            checksum: "d22bd2a41374fe15eaebd1cf003e07400b0f1ab8865bc4dad64e661dd6ea33fd"
+            url: "https://repo.vigo.tech/repository/sdk-vigo/ios/v6.26.2.20261203/Vigotvios-v6.26.2.20261203.zip",
+            checksum: "942e134aca499f9f4f4a1c0c0318090025488f753362591e3d00a77fd6b84c84"
         )
     ]
 )
